@@ -1,13 +1,5 @@
 # FMCG-Supply-Chain-Analysis
 
-[Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMWFiZGRiOTMtMjllNS00ZGFjLWI1NjItOTgzZjc3MDA0NDkxIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
-
-[Video Presentation HD](https://www.youtube.com/embed/ccVVqyDH2vA?si=M90reYfy6Lwg5rrg)
-
-[LinkedIn Post](https://www.linkedin.com/posts/mrajesh1312_codebasicsresumeprojectchallenge2-codebasicsresumeprojectchallenge2-activity-7135553059589398528-ZjQc?utm_source=share&utm_medium=member_desktop)
-
-[This Project Resources](https://codebasics.io/challenge/codebasics-resume-project-challenge)
-
 ***
 ## Table of Content 
 
@@ -290,3 +282,4 @@ This table contains information about OnTime, InFull and OnTime Infull informati
 
 # THANK YOU😁
   
+
